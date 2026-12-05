@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons - Fretwise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">fretwise</a>
+            <nav>
+                <a href="dashboard.html">Overview</a>
+                <a href="lessons.html" class="active">My lessons</a>
+                <a href="#">Practice</a>
+                <a href="#">Progress</a>
+                <a href="#">Saved</a>
+            </nav>
+            <div class="account">
+                <strong>Student account</strong>
+                <a href="signin.html">Sign out</a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <p class="greeting">Good afternoon, Alex</p>
+            <h1>Lessons</h1>
+            <p class="greeting">Work through each level at a comfortable pace.</p>
+
+            <div class="filters">
+                <button class="active" data-filter="all">All lessons</button>
+                <button data-filter="beginner">Beginner</button>
+                <button data-filter="intermediate">Intermediate</button>
+                <button data-filter="advanced">Advanced</button>
+            </div>
+
+            <div class="lesson-list">
+                <div class="lesson" data-level="beginner">
+                    <span class="number">01</span>
+                    <div class="info">
+                        <h3>Getting started</h3>
+                        <p>Guitar basics · 8 min</p>
+                    </div>
+                    <span class="tag">Completed</span>
+                </div>
+
+                <div class="lesson" data-level="beginner">
+                    <span class="number">02</span>
+                    <div class="info">
+                        <h3>Your first chords</h3>
+                        <p>Chord shapes · 12 min</p>
+                    </div>
+                    <span class="tag">Completed</span>
+                </div>
+
+                <div class="lesson" data-level="intermediate">
+                    <span class="number">03</span>
+                    <div class="info">
+                        <h3>Simple strumming</h3>
+                        <p>Rhythm · 10 min</p>
+                    </div>
+                    <span class="tag">In progress</span>
+                </div>
+
+                <div class="lesson" data-level="advanced">
+                    <span class="number">04</span>
+                    <div class="info">
+                        <h3>Changing between chords</h3>
+                        <p>Practice · 15 min</p>
+                    </div>
+                    <span class="tag">Locked</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="lessons.js"></script>
+</body>
+</html>

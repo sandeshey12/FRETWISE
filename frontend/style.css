@@ -167,3 +167,43 @@ a {
 .auth-form a { color: var(--forest); font-size: 12px; }
 .auth-form .forgot { align-self: flex-end; }
 .auth-form button { background: var(--forest); color: white; border: none; border-radius: 8px; padding: 12px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+
+.app { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: white; border-right: 1px solid var(--line); padding: 24px 16px; display: flex; flex-direction: column; gap: 32px; }
+.sidebar nav { display: flex; flex-direction: column; gap: 8px; }
+.sidebar nav a { color: var(--muted); font-size: 13px; padding: 10px 12px; border-radius: 8px; }
+.sidebar nav a.active { background: var(--soft-green); color: var(--forest); font-weight: 600; }
+.account { margin-top: auto; display: flex; flex-direction: column; gap: 6px; font-size: 12px; }
+.account a { color: var(--muted); }
+.content { flex: 1; padding: 32px 40px; }
+.content h1 { font-size: 28px; margin: 24px 0 8px; }
+.greeting { color: var(--muted); font-size: 13px; }
+.stats { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; }
+.card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 20px; min-width: 180px; }
+.card p { color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+.card h2 { font-size: 22px; }
+
+
+.panels { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; max-width: 900px; }
+.panel { flex: 1 1 320px; background: white; border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.panel h3 { font-size: 16px; }
+.panel h4 { font-size: 14px; }
+.panel p { color: var(--muted); font-size: 12px; }
+.tag { background: var(--soft-green); color: var(--forest); font-size: 11px; padding: 4px 10px; border-radius: 12px; }
+.panel progress { width: 100%; accent-color: var(--forest); }
+.chart { display: flex; justify-content: space-between; align-items: flex-end; width: 100%; font-size: 11px; color: var(--muted); }
+.chart div { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.chart span { width: 16px; background: var(--soft-green); border-radius: 4px; }
+.recommended { flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; max-width: 900px; margin-top: 16px; }
+
+
+.lesson-list { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; max-width: 900px; }
+.lesson { display: flex; align-items: center; gap: 16px; background: white; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.number { background: var(--soft-green); color: var(--forest); font-weight: 700; font-size: 13px; padding: 12px; border-radius: 8px; }
+.info { flex: 1; }
+.info h3 { font-size: 14px; margin-bottom: 4px; }
+.info p { color: var(--muted); font-size: 12px; }
+ 
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.filters button { background: white; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 12px; color: var(--muted); cursor: pointer; }
+.filters button.active { background: var(--soft-green); color: var(--forest); font-weight: 600; }

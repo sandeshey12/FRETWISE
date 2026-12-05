@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Fretwise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">fretwise</a>
+           <nav>
+    <a href="dashboard.html" class="active">Overview</a>
+    <a href="lessons.html">My lessons</a>   <!-- changed -->
+    <a href="#">Practice</a>
+    <a href="#">Progress</a>
+    <a href="#">Saved</a>
+</nav>
+            <div class="account">
+                <strong>Student account</strong>
+                <a href="signin.html">Sign out</a>
+            </div>
+        </aside>
+
+        <main class="content">
+            <p class="greeting">Good afternoon, Alex</p>
+            <h1>Your learning overview</h1>
+            <p class="greeting">Pick up where you left off.</p>
+
+            <div class="stats">
+                <div class="card"><p>Current level</p><h2>Beginner</h2></div>
+                <div class="card"><p>Lessons completed</p><h2>8 of 20</h2></div>
+                <div class="card"><p>Practice streak</p><h2>4 days</h2></div>
+            </div>
+            <div class="panels">
+    <section class="panel">
+        <h3>Continue learning</h3>
+        <span class="tag">In progress</span>
+        <h4>Basic chord changes</h4>
+        <p>Lesson 4 · Switching between chords</p>
+        <progress id="lessonProgress" value="60" max="100"></progress>
+        <a href="#" class="btn-primary">Continue</a>
+    </section>
+
+    <section class="panel">
+        <h3>This week's activity</h3>
+        <p>Practice sessions</p>
+        <div class="chart">
+            <div><span style="height: 40px"></span>M</div>
+            <div><span style="height: 60px"></span>T</div>
+            <div><span style="height: 35px"></span>W</div>
+            <div><span style="height: 75px"></span>T</div>
+            <div><span style="height: 50px"></span>F</div>
+            <div><span style="height: 65px"></span>S</div>
+            <div><span style="height: 25px"></span>S</div>
+        </div>
+    </section>
+</div>
+
+<section class="panel recommended">
+    <div>
+        <h3>Recommended next</h3>
+        <p>Try the beginner rhythm exercise to strengthen your timing.</p>
+    </div>
+    <a href="#" class="btn-primary">View lesson</a>
+</section>
+        </main>
+    </div>
+     <script src="dashboard.js"></script>
+</body>
+</html>
